@@ -1,0 +1,17 @@
+node_modules/
+npm-debug.log*
+*.log
+
+.DS_Store
+.env
+
+e2e/reports/
+coverage/
+.detox/
+
+apps/android/*.apk
+apps/iOS/Bitfinexdev.app/
+
+.idea/
+.vscode/
+
